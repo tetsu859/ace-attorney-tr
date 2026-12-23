@@ -2,11 +2,11 @@
 
 Nintendo DS oyunu **Phoenix Wright: Ace Attorney** (ABD) için ticari olmayan, Türkçe hayran çevirisi.
 
-**Sürüm:** v0.3 (test sürümü), 18.12.2026
+**Sürüm:** v0.4 (test sürümü), 23.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
-> **v0.3 bir test sürümüdür.** Beş davanın metni çevrildi, ama oyun içinde yalnız 1. ve 2. dava baştan sona oynandı. Ayrıntılar [Test](#test) bölümünde.
+> **v0.4 bir test sürümüdür.** Beş davanın metni çevrildi, ama oyun içinde yalnız 1. ve 2. dava baştan sona oynandı. Ayrıntılar [Test](#test) bölümünde.
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa ya da Japonya baskısı ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `78a907efc5c741249ce99eaa1b1c3322f10da352`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `0f9182646b5956677265c539bc9352d6e15ea30a`
 
 ## İndirme
 
@@ -47,7 +47,7 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Phoenix Wright - Ace Attorney (USA).nds" "Phoenix Wright Ace Attorney TR v0.3.xdelta" "Phoenix Wright Ace Attorney (TR).nds"
+xdelta3 -d -s "Phoenix Wright - Ace Attorney (USA).nds" "Phoenix Wright Ace Attorney TR v0.4.xdelta" "Phoenix Wright Ace Attorney (TR).nds"
 ```
 
 ## Neler çevrildi
@@ -74,7 +74,6 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Bilinen eksikler
 
-- Bölüm seçim ekranında dava adları İngilizce (ör. "Turnabout Samurai"); dava adları resimdedir, sonraki sürümde.
 - Kanıt odasının uzaktan görünüşündeki şeritler (yazısı okunmayacak kadar küçük) özgün bırakıldı.
 - Sesler ve seslendirilen ünlemler özgündür.
 
@@ -102,6 +101,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v0.4** (23.12.2026): dava adları bölüm seçiminde ve dava açılışında Türkçe
 - **v0.3** (18.12.2026): yeni balon yazıları, kişi kartlarında ad notları, olay yeri şeridi ve süs yazıları Türkçe
 - **v0.2** (18.12.2026): ilk açık sürüm (test)
 
@@ -121,5 +121,5 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Professor Layton and the Curious Village | v1.0 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
 | Tomodachi Collection | v1.0 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
-| Chrono Trigger | v0.9 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
-| Phoenix Wright: Ace Attorney | v0.3 (test sürümü) | [ace-attorney-tr](https://github.com/tetsu859/ace-attorney-tr) |
+| Chrono Trigger | v0.9.1 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Phoenix Wright: Ace Attorney | v0.4 (test sürümü) | [ace-attorney-tr](https://github.com/tetsu859/ace-attorney-tr) |
