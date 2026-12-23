@@ -188,8 +188,8 @@ https://tetsu859.com/
 
 Oyun                                      Sürüm  Depo
 Trace Memory                              v1.0   trace-memory-tr (https://github.com/tetsu859/trace-memory-tr)
-Professor Layton and the Curious Village  v1.0   professor-layton-tr (https://github.com/tetsu859/professor-layton-tr)
-Tomodachi Collection                      v1.0   tomodachi-collection-tr (https://github.com/tetsu859/tomodachi-collection-tr)
+Professor Layton and the Curious Village  v1.1   professor-layton-tr (https://github.com/tetsu859/professor-layton-tr)
+Tomodachi Collection                      v1.1   tomodachi-collection-tr (https://github.com/tetsu859/tomodachi-collection-tr)
 Hotel Dusk: Room 215                      v1.0   hotel-dusk-tr (https://github.com/tetsu859/hotel-dusk-tr)
 Chrono Trigger                            v0.9.1 (test sürümü)  chrono-trigger-tr (https://github.com/tetsu859/chrono-trigger-tr)
 Phoenix Wright: Ace Attorney              v0.4 (test sürümü)  ace-attorney-tr (https://github.com/tetsu859/ace-attorney-tr)
