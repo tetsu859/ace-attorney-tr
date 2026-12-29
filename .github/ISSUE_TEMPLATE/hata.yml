@@ -1,6 +1,6 @@
 name: Hata bildir
 description: "Yazım hatası, taşan ya da kesilen satır, çevrilmemiş yer ya da donma"
-title: "[v0.4] "
+title: "[v1.0] "
 body:
   - type: markdown
     attributes:
@@ -12,6 +12,7 @@ body:
       label: "Yama sürümü"
       description: "Hangi sürümü kurdunuz?"
       options:
+        - v1.0
         - v0.4
         - v0.3
         - v0.2
@@ -28,7 +29,7 @@ body:
     id: neresi
     attributes:
       label: "Oyunun neresinde?"
-      description: "Bölüm, yer, sahne"
+      description: "Dava, gün, yer"
     validations:
       required: true
   - type: textarea
